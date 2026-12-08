@@ -16,6 +16,7 @@ scoop install kettlehead1/paq8px
 | App | Description |
 | --- | --- |
 | [paq8px](https://github.com/hxim/paq8px) | Experimental lossless data compressor and entropy estimator (command line, portable) |
+| [zpaqfranz](https://github.com/fcorbelli/zpaqfranz) | Command-line archiver for deduplicated, incremental and versioned backups |
 
 Versions are updated automatically: the `Excavator` workflow runs `checkver` once a day and commits new manifest versions.
 
