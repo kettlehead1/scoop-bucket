@@ -15,6 +15,7 @@ scoop install kettlehead1/paq8px
 
 | App | Description |
 | --- | --- |
+| [Concat](https://github.com/jub0t/Concat) | Open-source video editor with multi-track editing and local AI tools |
 | [paq8px](https://github.com/hxim/paq8px) | Experimental lossless data compressor and entropy estimator (command line, portable) |
 | [zpaqfranz](https://github.com/fcorbelli/zpaqfranz) | Command-line archiver for deduplicated, incremental and versioned backups |
 
